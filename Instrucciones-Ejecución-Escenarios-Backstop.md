@@ -12,11 +12,11 @@ En la raíz  de la carpeta encontrará los siguientes archivos con las siguiente
 ``` 📂 backstop_data > Contiene la información y los resultados de las ejecuciones. Si no existe la carpeta se creará automáticamente después de iniciar e el script ```<br>
 
 ## Comando de ejecución
-Situarse dentro de la carpeta de los escenarios de Backstop y abril una terminal donde sea posible ejecutar comandos de node. <br>
+Situarse dentro de la carpeta de los escenarios de Backstop y abril una terminal donde sea posible ejecutar comandos de node. **Indispensable contar con los screenshot de cada versión en las carpetas v1 y v2**<br>
 ``` 🏃‍♀️ node index o node index.js ``` 
 
 ## Qué hace el script? 
-   1) Primero va localizar los archivos dentro de cada carpeta <br>
+   1) Primero va localizar los archivos dentro de cada carpeta v1 y v2 <br>
    2) Va ejecutar backstop  test, como evidenciamos en el tutorial este comando nos genera unas alertas. Aparecerá el navegador con solo una imagen y 
    solicitando una referencia. <br>
    3) Va ejecutar el comando backstop approve para que el paso anterior se convierta en la referencia.<br>
