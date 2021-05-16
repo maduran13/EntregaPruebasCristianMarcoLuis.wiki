@@ -2,7 +2,7 @@
 
 A partir de una nueva versión de GHOST, realizamos pruebas de regresión visual. Adicionalmente actualizamos los escenarios. 
 
-##Pruebas Ghost 3.42##
+## Pruebas Ghost 3.42##
 Dentro de la carpeta kraken y cypress, agregamos archivos para los escenarios de prueba en la versión 3.42 de Ghost. Así que podrán encontrar los archivos para las dos versiones en las mismas carpetas.
 
 ## Pruebas de VRT
