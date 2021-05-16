@@ -13,9 +13,18 @@ También agregamos una carpeta para resemble y otra para backstop en cada una al
 |--------| 
 |Crear Post |
 | Modificar Post |
+|Eliminar Post|
 | Crear Miembro |
 | Modificar Miembro |
 | Eliminar Miembro |
+| Crear Tag|
+| Modificar Tag|
+| Eliminar Tag|
+| Crear Page|
+| Modificar Page|
+| Eliminar Page|
+| Reprogramar Post|
+
 
 ## Pros/Contras herramientas VRT
 En el menú lateral de la derecha encontrará el respectivo enlace o puede hacer clic [aquí](https://github.com/maduran13/PruebasE2E/wiki/Herramientas-de-VRT). 
