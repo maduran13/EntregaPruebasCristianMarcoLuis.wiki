@@ -9,12 +9,7 @@ Dentro de la carpeta kraken y cypress, agregamos archivos para los escenarios de
 También agregamos una carpeta para resemble y otra para backstop en cada una almacenamos el código para la generación de reportes y también los escenarios de las funcionalidades escogidas. 
 
 ## Funcionalidades 
-|Funcionalidad|
-|Crear Post|
-|Modificar Post|
-|Crear Miembro|
-|Modificar Miembro|
-|Eliminar Miembro|
+|Funcionalidad||Crear Post||Modificar Post||Crear Miembro||Modificar Miembro||Eliminar Miembro|
 
 ## Pros/Contras herramientas VRT
 En el menú lateral de la derecha encontrará el respectivo enlace. 
