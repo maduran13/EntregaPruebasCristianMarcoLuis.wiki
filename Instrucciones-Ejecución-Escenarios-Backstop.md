@@ -1,18 +1,19 @@
 ## Instalación de dependencias <br>
-``` **Node JS y NPM**: disponible para descargar en https://nodejs.dev/ .Normalmente Node incluye NPM ``` <br>
-``` BackstopJS: npm install -g backstopjs ```
+
+``` ✔️ Node JS y NPM: disponible para descargar en https://nodejs.dev/ .Normalmente Node incluye NPM ``` <br>
+``` ✔️ BackstopJS: npm install -g backstopjs ```
 
 
 ## Estructura del proyecto
 En la raíz  de la carpeta encontrará los siguientes archivos con las siguientes funcionalidades. <br>
-``` index.js > Punto de entrada a la aplicación al script ``` <br>
-``` v1  > Carpeta que contiene los screenshots de la versión 1``` <br>
-``` v2  > Carpeta que contiene los screenshots de la versión 2``` <br>
-``` backstop_data> Contiene la información y los resultados de las ejecuciones. Si no existe la carpeta se creará automáticamente después de iniciar e el script ```<br>
+``` ⚙️ index.js > Punto de entrada a la aplicación al script ``` <br>
+``` 📂 v1  > Carpeta que contiene los screenshots de la versión 1``` <br>
+``` 📂 v2  > Carpeta que contiene los screenshots de la versión 2``` <br>
+``` 📂 backstop_data > Contiene la información y los resultados de las ejecuciones. Si no existe la carpeta se creará automáticamente después de iniciar e el script ```<br>
 
 ## Comando de ejecución
 Situarse dentro de la carpeta de los escenarios de Backstop y abril una terminal donde sea posible ejecutar comandos de node. <br>
-``` node index o node index.js ``` 
+``` 🏃‍♀️ node index o node index.js ``` 
 
 ## Qué hace el script? 
    1) Primero va localizar los archivos dentro de cada carpeta <br>
