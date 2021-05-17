@@ -5,7 +5,7 @@
 |---------------|-------------|
 |Amplia documentación	| |
 |Fácil instalación y ejecución|	|
-|| |
+|Flexible a la hora de personalizar el reporte html | |
 ||| 
 |Curva de aprendizaje corta	| |
 
