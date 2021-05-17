@@ -1,6 +1,6 @@
 ### Entrega Semana 6
 
-A partir de una nueva versión de GHOST, realizamos pruebas de regresión visual. Adicionalmente actualizamos los escenarios. 
+A partir de una nueva versión de GHOST, realizamos pruebas de regresión visual. Adicionalmente actualizamos los escenarios. Las versiones evaluadas fueron Versión 3.42.5 y la Versión 4.4.0
 
 - [Instrucciones de Ejecución Resemble](https://github.com/maduran13/PruebasE2E/wiki/Instrucciones-Ejecuci%C3%B3n-Escenarios-Resemble)
 - [Instrucciones de Ejecución Backstop](https://github.com/maduran13/PruebasE2E/wiki/Instrucciones-Ejecuci%C3%B3n-Escenarios-Backstop)
