@@ -3,10 +3,10 @@
              
 | Ventajas	| Desventajas |
 |---------------|-------------|
-|Amplia documentación	| |
-|Fácil instalación y ejecución|	|
+|Amplia documentación	| No se permite parametrizar un % de tolerancia o incertidumbre para calificar diferencias |
+|Fácil instalación y ejecución|	Se debe garantizar un correcto match de los escenarios after/before para coincidir correctamente comparaciones |
 |Flexible a la hora de personalizar el reporte html | |
-||| 
+|Rápida ejecución y validación de los escenarios de regresión visual|| 
 |Curva de aprendizaje corta	| |
 
 ###  Backstop 
