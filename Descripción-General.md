@@ -30,7 +30,7 @@ También agregamos una carpeta para resemble y otra para backstop en cada una al
 | Reprogramar Post|
 
 ## Reportes
-- [BackstopReport.pdf](https://github.com/MISW-4101-Practicas/MISW4101-202111-Grupo37/files/6490373/BackstopReport.pdf)
+- [BackstopReport (1).pdf](https://github.com/maduran13/PruebasE2E/files/6490828/BackstopReport.1.pdf)
 - [ResembleReport_1.pdf](https://github.com/maduran13/PruebasE2E/files/6490633/Resemble_VRT_Report_1.pdf)
 - [ResembleReport_2.pdf](https://github.com/maduran13/PruebasE2E/files/6490642/Resemble_VRT_Report_2.pdf)
 
