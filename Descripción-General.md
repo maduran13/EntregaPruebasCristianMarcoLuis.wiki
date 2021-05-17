@@ -27,6 +27,8 @@ También agregamos una carpeta para resemble y otra para backstop en cada una al
 
 ## Reportes
 [BackstopReport.pdf](https://github.com/MISW-4101-Practicas/MISW4101-202111-Grupo37/files/6490373/BackstopReport.pdf)
+[Resemble_1.pdf](https://github.com/MISW-4101-Practicas/MISW4101-202111-Grupo37/files/6490373/BackstopReport.pdf)
+[Resemble_2.pdf](https://github.com/MISW-4101-Practicas/MISW4101-202111-Grupo37/files/6490373/BackstopReport.pdf)
 
 ## Pros/Contras herramientas VRT
 En el menú lateral de la derecha encontrará el respectivo enlace o puede hacer clic [aquí](https://github.com/maduran13/PruebasE2E/wiki/Herramientas-de-VRT). 
