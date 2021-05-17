@@ -5,7 +5,7 @@
 |---------------|-------------|
 |Amplia documentación	| No se permite parametrizar un % de tolerancia o incertidumbre para calificar diferencias |
 |Fácil instalación y ejecución|	Se debe garantizar un correcto match de los escenarios after/before para coincidir correctamente comparaciones |
-|Flexible a la hora de personalizar el reporte html | |
+|Flexible a la hora de personalizar el reporte html | Se debe garantizar el tamaño del screen entre versiones para una mayor calidad de comparación|
 |Rápida ejecución y validación de los escenarios de regresión visual|| 
 |Curva de aprendizaje corta	| |
 
