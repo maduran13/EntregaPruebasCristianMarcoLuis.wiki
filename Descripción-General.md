@@ -39,7 +39,7 @@ También agregamos una carpeta para resemble y otra para backstop en cada una al
 - [ResembleReport_2.pdf](https://github.com/maduran13/PruebasE2E/files/6490642/Resemble_VRT_Report_2.pdf)
 
 ## Incidencias
-Se encuentran disponibles en la zona de [https://github.com/maduran13/PruebasE2E/issues](issue) de este repositorio. Reportamos cambios visuales que evidenciamos fueron muy notables. Sin embargo, somos conscientes que el uso de selectores de clase para nuestras pruebas puede que sea una manera de que en un futuro cuando se ajuste el diseño rompa las pruebas. 
+Se encuentran disponibles en la zona de [issue](https://github.com/maduran13/PruebasE2E/issues) de este repositorio. Reportamos cambios visuales que evidenciamos fueron muy notables. Sin embargo, somos conscientes que el uso de selectores de clase para nuestras pruebas puede que sea una manera de que en un futuro cuando se ajuste el diseño rompa las pruebas. 
 
 ## Pros/Contras herramientas VRT
 En el menú lateral de la derecha encontrará el respectivo enlace o puede hacer clic [aquí](https://github.com/maduran13/PruebasE2E/wiki/Herramientas-de-VRT). 
