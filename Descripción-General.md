@@ -2,6 +2,10 @@
 
 A partir de una nueva versión de GHOST, realizamos pruebas de regresión visual. Adicionalmente actualizamos los escenarios. 
 
+- [Instrucciones de Ejecución Resemble](https://github.com/maduran13/PruebasE2E/wiki/Instrucciones-Ejecuci%C3%B3n-Escenarios-Resemble)
+- [Instrucciones de Ejecución Backstop](https://github.com/maduran13/PruebasE2E/wiki/Instrucciones-Ejecuci%C3%B3n-Escenarios-Backstop)
+- [Cuadro Comparativo Herramientas VRT](https://github.com/maduran13/PruebasE2E/wiki/Herramientas-de-VRT)
+
 ## Pruebas Ghost 3.42 
 Dentro de la carpeta kraken y cypress, agregamos archivos para los escenarios de prueba en la versión 3.42 de Ghost. Así que podrán encontrar los archivos para las dos versiones en las mismas carpetas.
 
