@@ -22,6 +22,8 @@ Situarse dentro de la carpeta de los escenarios de Backstop y abril una terminal
    3) Va ejecutar el comando backstop approve para que el paso anterior se convierta en la referencia.<br>
    4) Realiza las operaciones necesarias  para preparar el siguiente comando. <br>
    5) Va ejecutar backstop test y nos va aparecer los resultados <br>
+## Post ejecución
+Se puede encontrar los reportes en backstop_data> html_report > index.html
 
 ## Curiosidades
 Todas las imágenes fueron cargadas en github pages para facilitar su consumo. https://github.com/CLAD741/scripthw y las urls varian dependiendo la versión y el nombre. Ej: host/version/nombreimg.png****
