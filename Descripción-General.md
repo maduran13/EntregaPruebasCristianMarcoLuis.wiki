@@ -28,6 +28,10 @@ También agregamos una carpeta para resemble y otra para backstop en cada una al
 | Modificar Page|
 | Eliminar Page|
 | Reprogramar Post|
+| Crear Integración|
+| Modificar Integración|
+| Eliminar Integración|
+| Crear Webhook |
 
 ## Reportes
 - [BackstopReport (1).pdf](https://github.com/maduran13/PruebasE2E/files/6490828/BackstopReport.1.pdf)
