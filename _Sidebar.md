@@ -3,3 +3,7 @@
 * [Instrucciones de uso escenarios Backstop](https://github.com/maduran13/PruebasE2E/wiki/Instrucciones-Ejecuci%C3%B3n-Escenarios-Backstop)<br>
 * [Instrucciones de uso escenarios Resemble](https://github.com/maduran13/PruebasE2E/wiki/Instrucciones-Ejecuci%C3%B3n-Escenarios-Resemble)<br>
 * [Pros/Contras herramientas VRT](https://github.com/maduran13/PruebasE2E/wiki/Herramientas-de-VRT)<br>
+
+
+###Semana 7
+*[Descripción General]
