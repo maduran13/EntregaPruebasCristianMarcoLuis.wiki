@@ -6,4 +6,4 @@
 
 
 ###Semana 7
-*[Descripción General]
+* [Descripción General](https://github.com/maduran13/PruebasE2E/wiki/S7:-Descripci%C3%B3n-General)
