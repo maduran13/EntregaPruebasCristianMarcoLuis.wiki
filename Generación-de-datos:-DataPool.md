@@ -1,4 +1,4 @@
-Utilizamos la herramienta Mockaroo para generar datos consistentes y estrechamente relacionados. 
+Utilizamos la herramienta Mockaroo para generar datos consistentes y estrechamente relacionados para nuestro datapool. 
 
 Es indispensable tener instalado [nodejs](https://nodejs.org/es/). Posteriormente, abrir la terminal en la carpeta para cada caso y realizar un ```npm install```
 
