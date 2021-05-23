@@ -1,0 +1,2 @@
+Codigo
+Estrategias Usadas
