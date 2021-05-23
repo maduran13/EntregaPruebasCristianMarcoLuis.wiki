@@ -9,8 +9,9 @@ Para el caso de kraken fueron creados los [nuevos escenarios](https://github.com
 
 ## Estrategias Usadas
 
-Datos A Priori
+Datos A Prior: Utilizamos la herramienta faker para generar un arreglo con los datos que necesitamos. Posteriormente. para el caso de cypress usamos una función dentro del escenario de prueba y kraken realizamos un script que se encarga de crear los archivos.feature
 
-Pool de datos
 
-Escenario Aleatorio 
+Pool de datos: Utilizamos la herramienta Mockaroo para generar data consistente. Luego, realizamos una lectura del archivo.json generado por la plataforma. Posteriormente, para el caso de cypress usamos una función dentro del escenario de prueba y kraken realizamos un script que se encarga de crear los archivos.feature
+
+Escenario Aleatorio: Utilizamos faker en cypress y kraken mediante sus respectivas librerías. En Cypress un ejemplo de función es faker.name.function() y en kraken utilizamos $name o $email
