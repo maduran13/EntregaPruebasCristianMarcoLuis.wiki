@@ -22,4 +22,6 @@ Para el caso de kraken fueron creados los [nuevos escenarios](https://github.com
 
 El principal error que presentamos fue para el caso de faker/kraken hay una incompatibilidad al usar $string porque el webdriver no soporta algunos de los caracteres que genera. 
 
-También se generaron problemas al momento de iniciar sesión evidentemente causado por los datos inválidos. Por lo tanto, tuvimos que realizar un login fallido con datos generados aleatoriamente. Luego, iniciamos sesión con los datos correctos para continuar con la ejecución del proceso. 
+También se generaron problemas al momento de iniciar sesión evidentemente causado por los datos inválidos. Por lo tanto, tuvimos que realizar un login fallido con datos generados aleatoriamente. Luego, iniciamos sesión con los datos correctos para continuar con la ejecución del proceso.
+
+[Click Para ver todos los issues](https://github.com/maduran13/PruebasE2E/issues) 
