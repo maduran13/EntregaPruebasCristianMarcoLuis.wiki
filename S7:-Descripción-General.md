@@ -9,13 +9,13 @@ Para el caso de kraken fueron creados los [nuevos escenarios](https://github.com
 
 ## Estrategias Usadas
 
-Datos A Priori: Utilizamos la herramienta faker para generar un arreglo con los datos que necesitamos. Posteriormente. para el caso de cypress usamos una función dentro del escenario de prueba y kraken realizamos un script que se encarga de crear los archivos.feature
+**Datos A Priori:** Utilizamos la herramienta faker para generar un arreglo con los datos que necesitamos. Posteriormente. para el caso de cypress usamos una función dentro del escenario de prueba y kraken realizamos un script que se encarga de crear los archivos.feature
 
-Pool de datos: Utilizamos la herramienta Mockaroo para generar data consistente. Luego, realizamos una lectura del archivo.json generado por la plataforma. Posteriormente, para el caso de cypress usamos una función dentro del escenario de prueba y kraken realizamos un script que se encarga de crear los archivos.feature
+**Pool de datos:** Utilizamos la herramienta Mockaroo para generar data consistente. Luego, realizamos una lectura del archivo.json generado por la plataforma. Posteriormente, para el caso de cypress usamos una función dentro del escenario de prueba y kraken realizamos un script que se encarga de crear los archivos.feature
 
-Escenario Aleatorio: Utilizamos faker en cypress y kraken mediante sus respectivas librerías. En Cypress un ejemplo de función es faker.name.function() y en kraken utilizamos $name o $email
+**Escenario Aleatorio:** Utilizamos faker en cypress y kraken mediante sus respectivas librerías. En Cypress un ejemplo de función es faker.name.function() y en kraken utilizamos $name o $email
 
-Datos Específicos: Para este tipo de casos, se identificaron los datos de user y login como datos específicos para la aplicación y poder continuar con los flujos de de pruebas e2e.
+**Datos Específicos:** Para este tipo de casos, se identificaron los datos de user y login como datos específicos para la aplicación y poder continuar con los flujos de de pruebas e2e.
 
 
 ## Incidentes
