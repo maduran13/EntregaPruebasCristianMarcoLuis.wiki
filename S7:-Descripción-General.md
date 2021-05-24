@@ -15,6 +15,8 @@ Pool de datos: Utilizamos la herramienta Mockaroo para generar data consistente.
 
 Escenario Aleatorio: Utilizamos faker en cypress y kraken mediante sus respectivas librerías. En Cypress un ejemplo de función es faker.name.function() y en kraken utilizamos $name o $email
 
+Datos Específicos: Para este tipo de casos, se identificaron los datos de user y login como datos específicos para la aplicación y poder continuar con los flujos de de pruebas e2e.
+
 
 ## Incidentes
 
