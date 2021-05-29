@@ -12,4 +12,4 @@
 * [Instrucciones Generación Escenario Aleatorio](https://github.com/maduran13/PruebasE2E/wiki/Instrucciones-generaci%C3%B3n-de-datos:-Escenario-Aleatorio.)
 
 ### Semana 8 
-* [Test][test]
+* [Descripción general](https://github.com/maduran13/PruebasE2E/wiki/S8:-Descripci%C3%B3n-General)
