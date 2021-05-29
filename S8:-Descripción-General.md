@@ -9,6 +9,15 @@ _A continuación, enunciaremos las actividades comprendidas en esta última entr
 Toda la información solicitada esta disponible en la siguiente [Wiki](https://github.com/maduran13/PruebasE2E/wiki)
 Puede navegar fácilmente con el menú ubicado en la derecha. 
 
+## Presupuesto 💰
+```
+humanos: 4 testers senior
+tiempo/humano:  8 horas/semana
+duración iteración: 8 semanas
+
+```
+
+
 ### Lista de actividades 📋
 
 ✔️ _Las estrategias son coherentes con el presupuesto de pruebas dado. [10 puntos]_
