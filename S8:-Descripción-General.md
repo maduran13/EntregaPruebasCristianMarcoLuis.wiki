@@ -4,6 +4,12 @@ Estrategia de pruebas Semana 8
 
 _A continuación, enunciaremos las actividades comprendidas en esta última entrega._
 
+## Video 🎥
+[Estrategia Final](https://web.microsoftstream.com/video/37216335-85f2-4e59-bec1-470322c0d643)
+
+## Documento 📃
+
+
 ## Wiki 📖
 
 Toda la información solicitada esta disponible en la siguiente [Wiki](https://github.com/maduran13/PruebasE2E/wiki)
