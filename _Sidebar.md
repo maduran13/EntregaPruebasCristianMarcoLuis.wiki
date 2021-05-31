@@ -13,3 +13,4 @@
 
 ### Semana 8 
 * [Descripción general](https://github.com/maduran13/PruebasE2E/wiki/S8:-Descripci%C3%B3n-General)
+* [Retrospectiva](https://github.com/maduran13/PruebasE2E/wiki/Retrospectiva)
