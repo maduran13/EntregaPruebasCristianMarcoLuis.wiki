@@ -37,4 +37,4 @@ X _Se reportan, en el sistema de registro de incidencias, por lo menos 20 issues
 Para este ítem usamos el [sistema de incidencias](https://github.com/maduran13/PruebasE2E/issues) de Github de este repositorio. 
 ```
 
-
+[Retrospectiva](https://github.com/maduran13/PruebasE2E/wiki/Retrospectiva)
