@@ -93,9 +93,9 @@
          <td>Empezar la semana con los entregables y tutoriales y los contenidos despues</td>
       </tr>
       <tr>
-         <td>Debo dejar de agrupar mucho codigo en los commits</td>
-         <td>Porque desde la perspectiva de otro desarrador le es dificil entender la implementación paso a paso</td>
-         <td>Controlando la cantidad de codigo escrito por funcionalidad e ir commitiando</td>
+         <td>Debo dejar de agrupar mucho código en los commits</td>
+         <td>Porque desde la perspectiva de otro desarrollador le es difícil entender la implementación paso a paso</td>
+         <td>Controlando la cantidad de código escrito por funcionalidad e ir commitiando</td>
       </tr>
    </tbody>
 </table>
@@ -107,19 +107,14 @@
          <td><strong>¿Qué acciones o compromisos me ayudarían a empezar a hacer esto?</strong>&nbsp;</td>
       </tr>
       <tr>
-         <td>Debo emepzar a realizae entregas mas oportunas</td>
-         <td>Porque garantizo una integración facil a tiempo y evito conflictos en el repo con mis compañeros</td>
-         <td>Programando las tareas entregables en equipo primero</td>
+         <td>Debo empezar a diseñar un plan de pruebas que me permita asegurar el flujo de entrada/salidas</td>
+         <td>Porque de esta forma garantizo que los test a escribir sean adecuados a lo que se espera probar</td>
+         <td>Por medio de un oráculo de pruebas  que defina de forma concreta las entradas y salidas esperadas</td>
       </tr>
       <tr>
-         <td>Debo empezar a validar la calidad del código</td>
-         <td>Porque aumento la covertura y la calidad estatica de las funcionalidades</td>
-         <td>Revisando en cada integración la herramienta de SonarQube</td>
-      </tr>
-      <tr>
-         <td>Debo emepezar a validar el tablero de Jenkins</td>
-         <td>Porque aseguro que mis aportes no afectan la integridad del proyecto</td>
-         <td>Validando en cada merge a master la ejecución total de los test en un ambiente no local</td>
+         <td>Evaluar con algun criterio el % de cubrimiento sobre la aplicación respecto a los test generados</td>
+         <td>Porque midiendo es la forma en que podemos analizar y mejorar los procesos dentro de la estrategia de pruebas</td>
+         <td>Realizando pruebas exploratorias e identificando las funcionalidades core o de mayor impacto y que tantos escenarios se cubren sobre los modulos</td>
       </tr>
    </tbody>
 </table>
@@ -136,14 +131,9 @@
          <td>Manteniendo la comunicación sincrona de inquietudes, entregas</td>
       </tr>
       <tr>
-         <td>Debo seguir participando en las reuniones semanales</td>
-         <td>Porque aqui se definen las tareas de cada uno y se agrean al kanban</td>
-         <td>Cumpliendo la asistencia a la reunion de forma semanal</td>
-      </tr>
-      <tr>
-         <td>Debo seguir cumpliendo con mis tareas</td>
-         <td>Porque aporto al cumplimiento de los objetivos como equipo</td>
-         <td>Responsabilizandome de mis tareas y entregandolas a tiempo</td>
+         <td>Debo seguir investigando y consultando sobre herramientas/apis y estrategias que puedan complementar una suite de pruebas robustas</td>
+         <td>Porque de este modo se complementan diferentes tipos de necesesidades que se pueden cubrir para el TNT definido </td>
+         <td>Indagando en blogs, foros y equipos especializados en Testing</td>
       </tr>
    </tbody>
 </table>
@@ -155,9 +145,9 @@
          <td><strong>¿Qué acciones o compromisos me ayudarían a hacer más de esto?</strong>&nbsp;</td>
       </tr>
       <tr>
-         <td>Debo mejorar la covertura y calidad de las pruebas</td>
-         <td>Porque aseguro la calidad de las entregas en covertura</td>
-         <td>Agregando mayor cantidad de test y escenarios por funcionalidad</td>
+         <td>Debo procurar siempre de usar las herramientas o apis de pruebas como Cypres/RipPuppet/Kraken de tal manera que sea facil de retomar por otros ingenieros automatizadores</td>
+         <td>Porque aseguro que el código es legible y mantenible en el tiempo por otras personas cuando el producto evolucione</td>
+         <td>Respetando las buenas practicas y los patrones definidos por cada una de las apis</td>
       </tr>
       <tr>
          <td>Debo mejorar la revisión de PR</td>
@@ -165,9 +155,9 @@
          <td>Revisando a detalle las funcionales entregas despues de realizar la mias</td>
       </tr>
       <tr>
-         <td>Debo mejorar mis aportes pensando en las heuristicas de nilsen</td>
-         <td>Porque garantizo interfaces de calidad</td>
-         <td>Integrando patrones y propuestas que soporten las heuristicas</td>
+         <td>Debo mejorar mis aportes pensando en heuristicas de reusabilidad como por ejemplo PageObjecy</td>
+         <td>Porque garantizo que la logica de pruebas es facilmente adaptable incluso cuando la interface grafica cambia</td>
+         <td>Integrando patrones que permitan aislar los recursos de GUI con los procesos funcionales a automatizar</td>
       </tr>
    </tbody>
 </table>
