@@ -1,7 +1,9 @@
 # Retrospectiva Pruebas Automatizadas
 ## Estrategia D.A.K.I 
 
+
 ### Reflexión Cristian Arango
+
 
 <table>
 <tbody>
@@ -78,7 +80,9 @@
 <td>Describir detalladamente la acción realizada en el mensaje del commit. &nbsp;</td></tr>
 </tbody></table>
 
+
 ### Reflexión Luis Castillo
+
 
 <table>
    <tbody>
@@ -162,7 +166,9 @@
    </tbody>
 </table>
 
+
 ### Reflexión Marco Durán
+
 
 <table><tbody><tr> <td><strong>¿Qué debo dejar de hacer? (DROP)</strong>&nbsp;</td> <td><strong>¿Por qué quiero dejar de hacerlo?</strong>&nbsp;</td> <td><strong>¿Qué acciones o compromisos me ayudarían a dejar de hacerlo?</strong>&nbsp;</td></tr> <tr><td>Debo dejar de hacer los tableros sin aún definir las tareas en equipo.</td><td>Porque requiero definir en equipo cada una de las tareas y así estar sincronizado y evitar conflictos en el código y planear bien mi semana.</td> <td>Comunicar al equipo sobre las tareas y registrarlas en las reuniones.</td></tr><tr><td>Debo dejar de hacer código solo teniendo en cuenta los tutoriales.</td> <td>Porque debo investigar mas a fondo los temas del curso y tomar los tutoriales no como guias sino como material de soporte.</td> <td>Investigar más a fondo los temas tomando otras fuentes de  información.</td></tr><tr><td>Debo dejar de hacer los temas al final de la semana.</td> <td>Para poder tener tiempo de respuesta en los últimos días en caso que se presenten inconvenientes.</td> <td>Empezar con los videos y tutoriales desde el comienzo de la semana.</td></tr></tbody></table>
 
