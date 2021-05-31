@@ -183,10 +183,10 @@
 <table>
 <tbody>
 <tr><td>
-<strong>Acciones Equipo 15</strong>
+<strong>Acciones del Equipo</strong>
 </td></tr>
-<tr><td>- Revisar el tablero de Jenkins una vez se realicen todos los Merge a la rama Master.</td></tr>
-<tr><td>- Revisar el análisis de SonarQube para mejorar la calidad del código y la bajar la deuda técnica.</td></tr>
+<tr><td>- Organizar un tablero kanban que permita priorizar actividades y definir responsable y fechas de entrega.</td></tr>
+<tr><td>- Verificar la calidad de las entregas de automatización por medio de PR y un flujo de git</td></tr>
 <tr><td>- Mantener las reuniones del equipo y la comunicación constante en el equipo.</td></tr>
 
 
