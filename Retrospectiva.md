@@ -17,9 +17,9 @@
 <td>Porque necesitamos mensajes más útiles para el futuro.&nbsp;</td>
 <td>Tomar un respiro antes de hacer merge, no hacerlos autómata. &nbsp;</td></tr>
 <tr>
-<td>Debo actualizar mi repositorio local constantemente. &nbsp;</td>
-<td>Porque a veces es necesario hacer retrabajo para corregir algunos cambios. &nbsp;</td>
-<td>Cada sesión propia de código hacer git pull antes de iniciar como un ritual. &nbsp;</td></tr>
+<td>Debo comenzar las entregas el primer día de la semana. &nbsp;</td>
+<td>Porque puede que aparezcan complicaciones en el camino. &nbsp;</td>
+<td>Planear granularmente la semana para evitar desorden en el cronograma. &nbsp;</td></tr>
 
 </tbody></table>
 
@@ -29,13 +29,13 @@
 <td><strong>¿Por qué debo empezar hacer esto?</strong>&nbsp;</td>
 <td><strong>¿Qué acciones o compromisos me ayudarían a empezar a hacer esto?</strong>&nbsp;</td></tr>
 <tr>
-<td>Fragmentar mis commits en pequeños. &nbsp;</td>
-<td>Para facilitar la gestión en caso de incidentes. &nbsp;</td>
-<td>Planear la historia de usuario antes de iniciarla. &nbsp;</td></tr>
+<td> Ser organizado en las pruebas. &nbsp;</td>
+<td>Para facilitar la gestión de las mismas. &nbsp;</td>
+<td>Después de terminar una prueba validar que este ordenada correctamente. &nbsp;</td></tr>
 <tr>
-<td>Revisar frecuentemente jenkins. &nbsp;</td>
-<td>Porque es importante validar la calidad del código. &nbsp;</td>
-<td>Agregar un marcador en el navegador para recordar fácilmente revisarlo. &nbsp;</td></tr>
+<td>Establecer una estrategia de pruebas desde el inicio. &nbsp;</td>
+<td>Porque es importante planear toda la iteración. &nbsp;</td>
+<td>Agregar un marcador en el navegador para recordar fácilmente revisarlo y seguirlo. &nbsp;</td></tr>
 <tr>
 <td>Buscar más allá del tutorial. &nbsp;</td>
 <td>Porque el tutorial es el punto de partida pero no el camino. &nbsp;</td>
@@ -49,13 +49,13 @@
 <td><strong>¿Por qué quiero seguir haciéndolo?</strong>&nbsp;</td>
 <td><strong>¿Qué acciones o compromisos me ayudarían a seguir haciéndolo?</strong>&nbsp;</td></tr>
 <tr>
-<td>Adelantar la historia en los primeros 3 días de la semana. &nbsp;</td>
-<td>Porque es mejor no dejar para última hora. &nbsp;</td>
-<td>Agendar en mi calendario un espacio Lunes, Martes y Miércoles. &nbsp;</td></tr>
+<td>Utilizar prácticas de TDD. &nbsp;</td>
+<td>Porque es la mejor forma de crear código de calidad. &nbsp;</td>
+<td>No se permite crear PR sin tests. &nbsp;</td></tr>
 <tr>
 <td>Comunicarme con los compañeros de grupo. &nbsp;</td>
-<td>Porque es importante notificar los cambios, errores para fortalecer la relación del grupo. &nbsp;</td>
-<td>Seguir pendiente del grupo de whatsapp. &nbsp;</td></tr>
+<td>Porque es importante notificar los cambios para mantener eficiencia y evitar re procesos. &nbsp;</td>
+<td>Establecer un canal oficial para hacer reporte de cambios. &nbsp;</td></tr>
 <tr>
 <td>Pruebas. &nbsp;</td>
 <td>porque debe ser nuestro principio de ahora en adelante. &nbsp;</td>
@@ -69,15 +69,15 @@
 <tr>
 <td>Mejorar la calidad de las pruebas unitarias. &nbsp;</td>
 <td>Porque nos guiamos principalmente del escenario aprendido en los tutoriales. &nbsp;</td>
-<td>Investigar la documentación de jasmine. &nbsp;</td></tr>
+<td>Investigar documentaciones para hacer suites más robustas. &nbsp;</td></tr>
 <tr>
-<td>Mejorar la calidad de las pruebas de integración. &nbsp;</td>
+<td>Mejorar la calidad de las pruebas de e2e. &nbsp;</td>
 <td>Porque nos guiamos principalmente del escenario aprendido en los tutoriales. &nbsp;</td>
-<td>Investigar la documentación de jamsmine.  &nbsp;</td></tr>
+<td>Investigar la documentación de cypress y casos de uso más avanzados.  &nbsp;</td></tr>
 <tr>
-<td>Mejorar la calidad de los commits en mi rama. &nbsp;</td>
+<td>Mejorar la calidad de mis pruebas agregando diversidad de tipos y técnicas. &nbsp;</td>
 <td>Porque me permitirá crear un flujo de trabajo propio a nivel profesional. &nbsp;</td>
-<td>Describir detalladamente la acción realizada en el mensaje del commit. &nbsp;</td></tr>
+<td>Planear antes de cada iteración las pruebas que generaré. &nbsp;</td></tr>
 </tbody></table>
 
 
