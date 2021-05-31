@@ -8,7 +8,7 @@ _A continuación, enunciaremos las actividades comprendidas en esta última entr
 [Estrategia Final](https://web.microsoftstream.com/video/37216335-85f2-4e59-bec1-470322c0d643)
 
 ## Documento 📃
-
+[Estrategia Final](https://github.com/maduran13/EntregaPruebasCristianMarcoLuis/files/6567606/Estrategia_Propuesta_Final.pdf)
 
 ## Wiki 📖
 
