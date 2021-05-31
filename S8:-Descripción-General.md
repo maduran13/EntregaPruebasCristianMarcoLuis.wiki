@@ -10,6 +10,9 @@ _A continuación, enunciaremos las actividades comprendidas en esta última entr
 ## Documento 📃
 [Estrategia Final](https://github.com/maduran13/EntregaPruebasCristianMarcoLuis/files/6567606/Estrategia_Propuesta_Final.pdf)
 
+## Inventario Pruebas Exploratorias
+[Pruebas exploratorias](https://uniandes-my.sharepoint.com/:x:/g/personal/l_castillo1_uniandes_edu_co/EShUyk-_w3FIv51kFiNZdB8B51GiD81Uc95LUF38MacBfQ?e=xLmxTe)
+
 ## Wiki 📖
 
 Toda la información solicitada esta disponible en la siguiente [Wiki](https://github.com/maduran13/PruebasE2E/wiki)
